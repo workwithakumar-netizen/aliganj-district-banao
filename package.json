@@ -1,0 +1,10 @@
+{
+  "name": "aliganj-district-banao",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aliganj District campaign site with Vercel Postgres supporter storage and a protected coordinator dashboard.",
+  "dependencies": {
+    "@vercel/postgres": "^0.10.0"
+  }
+}
